@@ -77,8 +77,8 @@ This route is used by the client to authenticate. It is both used by the custome
 Request:
 ```json
 {
-    username: "username",
-    password: "password"
+    "username": "username",
+    "password": "password"
 }
 ```
 
