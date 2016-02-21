@@ -16,53 +16,54 @@ For every different main-route (e.g. /authenticate, /customers, /shares, /compan
 @Stateless
 @XmlRootElement
 @TransactionManagement(TransactionManagementType.CONTAINER)
-public class CustomerResource{
-	@EJB
-	private CustomerService customerService;
+public class CustomerResource {
+ @EJB
+ private CustomerService customerService;
 
-	@EJB
-	private CustomerDTOMapper customerDTOMapper;
+ @EJB
+ private CustomerDTOMapper customerDTOMapper;
 
-	@Path("/")
-	@GET
-	@Produces("application/json")
-	public ArrayList<CustomerDTO> getCustomers(String customerName) {
-           ResponseDTO responseDTO = new ResponseDTO();
-           // some code
-  
-           List<Customer> customerList = customerService.getCustomer(customerName);
-           List<CustomerDTO> customerDTOList= customerDTOMapper.mapToCustomerDTOList(customerList);
-	   
-           responseDTO.setData(customerDTOList);
-	   responseDTO.setStatus(0);
-           return responseDTO;
-        }
+ @Path("/")
+ @GET
+ @Produces("application/json")
+ public ArrayList < CustomerDTO > getCustomers(String customerName) {
+   ResponseDTO responseDTO = new ResponseDTO();
+   // some code
+
+   List < Customer > customerList = customerService.getCustomer(customerName);
+   List < CustomerDTO > customerDTOList = customerDTOMapper.mapToCustomerDTOList(customerList);
+
+   responseDTO.setData(customerDTOList);
+   responseDTO.setStatus(0);
+   return responseDTO;
+  }
+  ...
+}
 ```
 
 and uses the following response-object.
 ```java
 @XmlRootElement
-public class ResponseDTO<T> implements Serializable {
+public class ResponseDTO < T > implements Serializable {
 
-	private T data;
-	private int status;
+ private T data;
+ private int status;
 
-	public T getData() {
-		return data;
-	}
+ public T getData() {
+  return data;
+ }
 
-	public void setData(T data) {
-		this.data = data;
-	}
+ public void setData(T data) {
+  this.data = data;
+ }
 
-	public int getStatus() {
-		return status;
-	}
+ public int getStatus() {
+  return status;
+ }
 
-	public void setStatus(int status) {
-		this.status = status;
-	}
-
+ public void setStatus(int status) {
+  this.status = status;
+ }
 }
 ```
 
