@@ -1,8 +1,10 @@
 # Initial Situation
+![](https://github.com/halwaxt/bic4-sam/blob/master/tradingService.png)
 
 Aboves image shows the overall architecture of the trading architecture, implemented in the SAM course. To make it short: There are different clients, interacting with client-side angular-applications in any browser, which interact by http-requests with the rest-interface of the bank service. The trading service is interacting with the database, which holds data about the customers and their shares - together with replicated data of the stock service. There are a number of workers, which interact with the database (in this case with the "orders", which have to be processed), and one worker, which replicates the information of the stock service on a regular basis. The clients are polling their orders from the bank service and give the customers information about the orders.
 
 ## REST Server Interface
+![](https://github.com/halwaxt/bic4-sam/blob/master/tradingServiceMarked2.png)
 
 This section describes the rest-interface which is provided by the bank service.
 
@@ -319,5 +321,6 @@ Response - 200:
 The rest is done in the service itself, which is described in the next chapter.
 
 ## REST Server Architecture
+![](https://github.com/halwaxt/bic4-sam/blob/master/tradingServiceMarked.png)
 
 This section describes the main part of the application - the bank service. By its rest-interface, the bank service is used by the clients to get information about orders, to buy and sell shares, and to process any other interactions by customers and employees.
