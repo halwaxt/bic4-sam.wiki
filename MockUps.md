@@ -5,6 +5,5 @@ Funktionen für Kunde: kaufen, verkaufen, auflisten der eigenen Aktien (MyShares
 Als Mitarbeiter kann man unter Customers sich alle Kunden auflisten lassen, den gewünschten Kunden auswählen und danach werden die selben Funktionen wie als Kunde zur Verfügung gestellt (ersichtlich durch "as Customer").
 Ebenfalls ist es Möglich einen neuen Kunden anzulegen. Damit der Mitarbeiter weiß, für welchen Kunden aktuelle eingekauft oder verkauft wird, wird nach der Auswahl des Kunden "logged in as Kundexy" angeführt. 
 
-Ich hab die .png-Dateien hochgeladen und auch die trading.bmpr. Dafür einfach unter https://balsamiq.com/ das Tool runter laden.
-
+Ich hab die .png-Dateien hochgeladen und auch die trading.bmpr. Dafür einfach unter https://balsamiq.com/ das Tool runter laden. Ebenfalls alles zusammengefasst in einem .pdf. 
 Freu mich über alle Vorschläge und Änderungswünsche, hab die UI jetzt so mager wie möglich gehalten, hoffe das ist in eurem Sinn. :)
