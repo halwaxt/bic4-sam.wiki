@@ -1,5 +1,7 @@
+alle Tabellen und Methoden habe ich auch als Excel hinzugefügt
+
 # Tabellen
-1) Client Kunden bzw. Mitarbeiterinformationen zu speichern:  
+1) Client: um Kunden bzw. Mitarbeiterinformationen zu speichern:  
 User-ID (INT_10) - Schlüsselfeld    
 Nachname (CHAR)	  
 Vorname (CHAR)	  
