@@ -23,6 +23,11 @@ auch ein Mitarbeiter wird diese Flag gesetzt.
 ## Tabelle Depot
 Bei jeder Transaktion werden alle Informationen dazu gespeichert, An- und Verkauf unterscheiden sich dabei durch das Vorzeichen der Shares.		
 				
+# Datenbankoperationen
+User-ID	createClient(char nachname, char vorname, char mitarbeiter, double volumen)  
+legt einen Kunden an			
 				
-				
+List<Client> getClients(int User-ID, char nachname, char vorname)
+liefert Informationen zu Kunden, alle Übergabeparameter sind mit Wildcard möglich
+
 
