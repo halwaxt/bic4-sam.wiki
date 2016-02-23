@@ -33,8 +33,8 @@ liefert Informationen zu Kunden, alle Übergabeparameter sind mit Wildcard mögl
 void addTransaction(int User-ID, String CompanyName, in shares, double tradeprice)  
 speichert eine Transaktion in der Tabelle Depot, erhöht/senkt das Volumen des Kunden
 
-List<Depot>getDepots(int User-ID, String CompanyName)
+List<Depot>getDepots(int User-ID, String CompanyName)  
 liefert Depotinformationen, alle Übergabeparameter sind mit Wildcard möglich
 
-double getVolume(int User-ID)
+double getVolume(int User-ID)  
 liefert das Aktienvolumen eines Kunden bzw. der ganzen Bank wenn keine User-ID übergeben wird
