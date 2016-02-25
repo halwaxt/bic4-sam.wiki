@@ -22,8 +22,11 @@ Trade Price (Double)
 
 ## Bestellungen / Orders
 companyName
+
 shares
+
 state (inProgress, completed, failed)
+
 type (buy, sell)
 
 ## Stock-Persistenz
