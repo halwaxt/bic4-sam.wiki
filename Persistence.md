@@ -7,7 +7,6 @@ Nachname (CHAR)
 Vorname (CHAR)	  
 Mitarbeiter (CHAR_1)	  
 Volumen (Double)  
-
 				
 2) Depot			
 Kunde (INT_10) - Schlüsselfeld/Fremdschlüssel  
@@ -16,7 +15,13 @@ Timestamp (INT) - Schlüsselfeld
 Shares (INT)  
 Trade Price (Double)  
 
-3) Stock-Persistenz?
+3) Bestellungen / Orders
+"companyName"
+"shares"
+"state": "inProgress"
+"type": "buy/sell"
+
+4) Stock-Persistenz?
 				
 ## Tabelle Client				
 Bei Anlage wird automatisch eine User-ID vergeben, Nachname, Vorname und Volumen sind Pflichtfelder. Ist der Client
