@@ -16,10 +16,10 @@ Shares (INT)
 Trade Price (Double)  
 
 3) Bestellungen / Orders
-"companyName"
-"shares"
-"state": "inProgress"
-"type": "buy/sell"
+companyName
+shares
+state (inProgress, completed, failed)
+type (buy, sell)
 
 4) Stock-Persistenz?
 				
